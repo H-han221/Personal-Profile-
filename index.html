@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="personal-profile">
+
+        <h1>Hanan Bedru</h1>
+
+        <img src="code.jpg.jpeg" alt="My Photo" class="profile-img">
+
+        <p class="Dep">Computer Science and Engineering</p>
+
+        <p id="bio">
+            I am a third-year Computer Science and Engineering student at ASTU
+            with interests in web development and data science.
+            I am actively building skills in both areas to shape my future career.
+        </p>
+
+        <button onclick="toggleBio(this)">Hide Bio</button>
+
+
+        <h2>Contact Me</h2>
+
+        <form onsubmit="showAlert()">
+            <label>
+                Name:<br>
+                <input type="text" name="name" required>
+            </label>
+            <br><br>
+
+            <label>
+                Email:<br>
+                <input type="email" name="email" required>
+            </label>
+            <br><br>
+
+            <label>
+                Message:<br>
+                <textarea name="message" rows="4" cols="30"></textarea>
+            </label>
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+
+    <!-- JavaScript (MUST be here) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
